@@ -1,0 +1,37 @@
+{
+  "name": "research-paper-skills",
+  "version": "0.1.0",
+  "description": "Codex skills for complete paper explanation and paper-to-code reproduction workflows.",
+  "type": "module",
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "bin": {
+    "research-paper-skills": "bin/install.mjs"
+  },
+  "files": [
+    "bin/",
+    "plugins/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/swordfate3/research-paper-workflow-skills.git"
+  },
+  "homepage": "https://github.com/swordfate3/research-paper-workflow-skills#readme",
+  "bugs": {
+    "url": "https://github.com/swordfate3/research-paper-workflow-skills/issues"
+  },
+  "keywords": [
+    "codex",
+    "skills",
+    "research",
+    "paper",
+    "reproduction"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "dry-run": "node bin/install.mjs --dry-run",
+    "install:local": "node bin/install.mjs",
+    "pack:dry-run": "npm pack --dry-run"
+  }
+}

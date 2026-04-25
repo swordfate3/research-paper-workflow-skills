@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Code Reproducer"
+  short_description: "Verified paper-to-code reproduction workflow"
+  default_prompt: "根据论文完整复现代码和实验"

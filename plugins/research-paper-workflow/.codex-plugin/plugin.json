@@ -1,0 +1,34 @@
+{
+  "name": "research-paper-workflow",
+  "version": "0.1.0",
+  "description": "Skills for complete plain-language paper explanation and verified paper-to-code reproduction.",
+  "author": {
+    "name": "Local Research Workflow"
+  },
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "paper",
+    "explanation",
+    "reproduction",
+    "paper-to-code"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Research Paper Workflow",
+    "shortDescription": "Explain papers and reproduce them as verified code.",
+    "longDescription": "Provides two Codex skills: paper-explainer for complete plain-language paper walkthroughs, and paper-code-reproducer for turning papers into tested code, experiments, usage docs, and honest reproduction reports.",
+    "developerName": "Local Research Workflow",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "完整通俗解读这篇论文",
+      "根据论文完整复现代码和实验",
+      "生成论文到代码映射和使用教程"
+    ],
+    "brandColor": "#2563EB"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Explainer"
+  short_description: "Complete plain-language research paper walkthroughs"
+  default_prompt: "完整通俗解读这篇论文"
