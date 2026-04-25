@@ -22,9 +22,32 @@ plugins/research-paper-workflow/
 - 已安装 Codex，并且本机存在可写的 `~/.codex` 目录
 - 如果要从 GitHub 直接安装，需要能访问 GitHub
 
-## 从 GitHub 安装
+## 推荐安装：使用 skills CLI
 
-仓库推送到 GitHub 后，可直接运行：
+如果只需要安装两个 Agent Skills，推荐使用通用 `skills` CLI：
+
+```bash
+npx skills add swordfate3/research-paper-workflow-skills --skill '*' -a codex -g -y
+```
+
+也可以只安装其中一个：
+
+```bash
+npx skills add swordfate3/research-paper-workflow-skills --skill paper-explainer -a codex -g -y
+npx skills add swordfate3/research-paper-workflow-skills --skill paper-code-reproducer -a codex -g -y
+```
+
+查看仓库里有哪些 skill：
+
+```bash
+npx skills add swordfate3/research-paper-workflow-skills --list
+```
+
+这会把 skill 安装到 Codex 的全局 skill 目录。安装后建议重启 Codex，让新 skill 被重新扫描。
+
+## 可选安装：完整 Codex 插件包
+
+如果你希望连 `plugins/research-paper-workflow/.codex-plugin/plugin.json` 这个 Codex plugin bundle 也一起复制到 `~/.codex/plugins/`，可以使用本仓库自带的安装器：
 
 ```bash
 npx --yes github:swordfate3/research-paper-workflow-skills
@@ -42,7 +65,12 @@ npx --yes github:swordfate3/research-paper-workflow-skills --dry-run
 npx --yes github:swordfate3/research-paper-workflow-skills --codex-home /path/to/.codex
 ```
 
-## 本地安装
+安装器会复制：
+
+- 插件包到 `~/.codex/plugins/research-paper-workflow`
+- 两个 skill 到 `~/.codex/skills/paper-explainer` 和 `~/.codex/skills/paper-code-reproducer`
+
+## 本地开发安装
 
 在仓库根目录运行：
 
@@ -59,13 +87,6 @@ node bin/install.mjs --list
 node bin/install.mjs --dry-run
 node bin/install.mjs
 ```
-
-安装器会复制：
-
-- 插件包到 `~/.codex/plugins/research-paper-workflow`
-- 两个 skill 到 `~/.codex/skills/paper-explainer` 和 `~/.codex/skills/paper-code-reproducer`
-
-安装后建议重启 Codex，让新 skill 被重新扫描。
 
 ## 使用方式
 
